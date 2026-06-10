@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #4DA8DA; /* Clear Sky Blue */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    user-select: none;
+}
+
+canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+#start-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(234, 210, 168, 0.95); /* Sandy overlay */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    cursor: pointer;
+    transition: opacity 0.5s ease;
+}
+
+#start-screen h1 {
+    font-size: 3.5rem;
+    margin-bottom: 5px;
+    color: #ff8c00; /* Sun orange */
+    text-shadow: 2px 2px 0px rgba(255,255,255,0.5);
+}
+
+#start-screen p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
